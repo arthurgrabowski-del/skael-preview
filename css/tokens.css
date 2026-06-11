@@ -1,0 +1,92 @@
+/* ============================================================
+   tokens.css — Design tokens, fonts, fluid root, reset
+   Werte 1:1 aus webflow-export (siehe DESIGN-TOKENS.md)
+   ============================================================ */
+
+/* ---------- Self-hosted fonts ---------- */
+@font-face { font-family:'Monomials'; src:url('../fonts/Monomials.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Helveticanowdisplay'; src:url('../fonts/HelveticaNowDisplay-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Helveticanowdisplay'; src:url('../fonts/HelveticaNowDisplay-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+
+@font-face { font-family:'Instrument Sans'; font-style:normal; font-weight:400; font-display:swap; src:url('../fonts/InstrumentSans-400.woff2') format('woff2'); }
+@font-face { font-family:'Instrument Sans'; font-style:normal; font-weight:500; font-display:swap; src:url('../fonts/InstrumentSans-500.woff2') format('woff2'); }
+@font-face { font-family:'Instrument Sans'; font-style:normal; font-weight:600; font-display:swap; src:url('../fonts/InstrumentSans-600.woff2') format('woff2'); }
+@font-face { font-family:'Instrument Sans'; font-style:normal; font-weight:700; font-display:swap; src:url('../fonts/InstrumentSans-700.woff2') format('woff2'); }
+@font-face { font-family:'JetBrains Mono'; font-style:normal; font-weight:400; font-display:swap; src:url('../fonts/JetBrainsMono-400.woff2') format('woff2'); }
+@font-face { font-family:'JetBrains Mono'; font-style:normal; font-weight:500; font-display:swap; src:url('../fonts/JetBrainsMono-500.woff2') format('woff2'); }
+@font-face { font-family:'Jost'; font-style:normal; font-weight:400; font-display:swap; src:url('../fonts/Jost-400.woff2') format('woff2'); }
+@font-face { font-family:'Jost'; font-style:normal; font-weight:500; font-display:swap; src:url('../fonts/Jost-500.woff2') format('woff2'); }
+/* Playfair Display Italic = Ersatz für ivypresto-headline (Adobe Typekit, nicht im Export). Siehe NOTES.md */
+@font-face { font-family:'Playfair Display'; font-style:italic; font-weight:400; font-display:swap; src:url('../fonts/PlayfairDisplay-400i.woff2') format('woff2'); }
+@font-face { font-family:'Playfair Display'; font-style:italic; font-weight:500; font-display:swap; src:url('../fonts/PlayfairDisplay-500i.woff2') format('woff2'); }
+
+/* ---------- Tokens ---------- */
+:root {
+  /* Farben */
+  --black:#000; --white:#fff;
+  --grey-text:#848484; --section-dark:#040404; --grey-background:#f9f9f9;
+  --blue:#9ab1d9; --blue-gray:#506c83;
+
+  /* Font-Stacks */
+  --font-primary:"Instrument Sans", sans-serif;
+  --helvetica:Helveticanowdisplay, Arial, sans-serif;
+  --font-mono:Monomials, Verdana, sans-serif;
+  --fontjetbrains-mono:"JetBrains Mono", sans-serif;
+  --font-button:Jost, sans-serif;
+  --ivy:"Playfair Display", serif;          /* Ersatz für ivypresto-headline */
+
+  /* Signature-Gradients */
+  --grad-button:linear-gradient(142.25deg, #FFFFFF -111.78%, #7990B6 87.55%);
+  --grad-header-marquee:linear-gradient(172.65deg, #FFFFFF -176.91%, #7990B6 160.69%);
+  --grad-card-1:linear-gradient(113.92deg, #FFFFFF 2.53%, #9AB1D9 157.63%);
+  --grad-card-2:linear-gradient(159.27deg, #FFFFFF -2.76%, #9AB1D9 177.88%);
+  --grad-outcome-icon:linear-gradient(117.01deg, #FFFFFF -32.87%, #9AB1D9 100.87%, #476DB6 163.81%);
+  --grad-faq:linear-gradient(180deg, rgba(166,187,217,.5) 0%, rgba(166,187,217,.09) 72.49%);
+  --grad-bg-01:linear-gradient(180deg, #E8ECF0 0%, #F0F0F0 100%);
+  --grad-bg-unser:linear-gradient(180deg, #E9EDF1 0%, #E8ECF0 100%);
+  --grad-audit:linear-gradient(180deg, #FFFFFF 0%, #F0F0F0 100%);
+  --grad-clouds:linear-gradient(180deg, #F0F0F0 0%, #FFFFFF 100%);
+
+  /* Shadows */
+  --shadow-navbar:0 0 13px #0000001c;
+  --shadow-glass:inset 0 -1px 1px #fff3, inset 1px 1px 1px #ffffff96;
+  --shadow-card:6.27px 6.27px 19.49px -1.2px #0000002e;
+  --shadow-card-lg:10.92px 10.92px 33.97px -2.08px #0000002e;
+  --shadow-outcome:0 0 17px #a6bbd999;
+  --shadow-dot:0 2px 4px -2px #9797B9 inset, 0 1px 1px 0 #FFFFFF;
+
+  /* Container */
+  --container-l:73.75rem;
+  --container-1320:82.5rem;
+  --container-nav:53.125rem;
+  --section-pad-x:4.5rem;
+}
+
+/* ---------- Fluide Root-Font-Size (exakt aus Webflow) ---------- */
+html { font-size: calc(0.625rem + 0.41666666666666663vw); }
+@media screen and (max-width:1920px){ html{ font-size: calc(0.625rem + 0.41666666666666674vw);} }
+@media screen and (max-width:1440px){ html{ font-size: calc(0.1982182628062361rem + 0.8908685968819599vw);} }
+@media screen and (max-width:991px) { html{ font-size: calc(0.44698660714285715rem + 0.8928571428571428vw);} }
+@media screen and (max-width:767px) { html{ font-size: calc(0.6671006944444444rem + 0.6944444444444444vw);} }
+@media screen and (max-width:479px) { html{ font-size: calc(0.6218487394957983rem + 1.680672268907563vw);} }
+@media screen and (max-width:375px) { html{ font-size: calc(0.7493036211699164rem + 1.1142061281337046vw);} }
+
+/* ---------- Reset ---------- */
+*,*::before,*::after { box-sizing:border-box; }
+html,body { margin:0; padding:0; }
+body {
+  background-color:var(--white);
+  color:var(--black);
+  font-family:var(--helvetica);
+  font-size:14px;
+  line-height:20px;
+  -webkit-font-smoothing:antialiased;
+  font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4,h5,h6,p { margin:0; }
+img { display:block; max-width:100%; }
+a { color:inherit; text-decoration:none; }
+ul { margin:0; padding:0; list-style:none; }
+button { font:inherit; color:inherit; background:none; border:none; cursor:pointer; }
+:focus-visible { outline:2px solid var(--blue); outline-offset:2px; }

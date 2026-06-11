@@ -1,0 +1,30 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1466_3513)">
+<g clip-path="url(#clip1_1466_3513)">
+<g clip-path="url(#clip2_1466_3513)">
+<mask id="mask0_1466_3513" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="12" y="12" width="24" height="24">
+<path d="M36 12H12V36H36V12Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_1466_3513)">
+<path d="M15 15V33H33" stroke="#A6BBD9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path opacity="0.5" d="M32 30V33" stroke="#A6BBD9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path opacity="0.5" d="M28 28V32.9999" stroke="#A6BBD9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path opacity="0.5" d="M24 25V32.9999" stroke="#A6BBD9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path opacity="0.5" d="M20 28V32.9999" stroke="#A6BBD9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path opacity="0.5" d="M15 23C21 23 20 18 24 18C28 18 27 23 33 23" stroke="#A6BBD9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_1466_3513">
+<rect width="48" height="48" fill="white"/>
+</clipPath>
+<clipPath id="clip1_1466_3513">
+<rect width="47.25" height="47.25" fill="white"/>
+</clipPath>
+<clipPath id="clip2_1466_3513">
+<rect width="47.25" height="47.25" fill="white"/>
+</clipPath>
+</defs>
+</svg>

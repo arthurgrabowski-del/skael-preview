@@ -1,0 +1,71 @@
+/* ============================================================
+   Section 13 — Zwischen-Section / Clouds-Spacer
+   ============================================================ */
+
+.clouds-div {
+  justify-content: center;
+  align-items: center;
+  height: 34.0625rem;
+  display: flex;
+  position: relative;
+}
+.l-cloud {
+  z-index: 10;
+  width: 50rem;
+  height: 50rem;
+  position: absolute;
+  inset: 0% auto 0% 0%;
+}
+.r-cloud {
+  z-index: 10;
+  width: 50rem;
+  height: 50rem;
+  position: absolute;
+  inset: 0% 0% 0% auto;
+}
+.clouds-logo {
+  z-index: 2;
+  justify-content: center;
+  align-items: center;
+  width: 38rem;
+  height: 12.5rem;
+  display: flex;
+  position: relative;
+}
+.cloud-circle-blur {
+  opacity: .49;
+  filter: blur(20px);
+  background-color: #e0ebfd;
+  border-radius: 100vw;
+  flex: none;
+  width: 12.5rem;
+  height: 100%;
+  margin-left: -24%;
+  margin-right: -24%;
+}
+.cloud-skael {
+  z-index: 10;
+  width: 3rem;
+  height: 3rem;
+  position: absolute;
+}
+.gradient-clouds {
+  z-index: 1;
+  background: var(--grad-clouds);
+  position: absolute;
+  inset: 0%;
+}
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 991px) {
+  .l-cloud, .r-cloud { width: 30rem; height: 30rem; }
+}
+@media screen and (max-width: 767px) {
+  .l-cloud { transform: translate(-50%); }
+  .r-cloud { transform: translate(50%); }
+}
+@media screen and (max-width: 479px) {
+  .clouds-div { height: 28rem; }
+  .l-cloud { left: -7rem; transform: none; }
+  .r-cloud { right: -8.8rem; transform: none; }
+}

@@ -1,0 +1,16 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_309_549)">
+<rect x="4" y="4" width="12" height="12" rx="6" fill="#A6BBD9" fill-opacity="0.12"/>
+</g>
+<mask id="path-2-inside-1_309_549" fill="white">
+<path d="M4 4H20V20H4V4Z"/>
+</mask>
+<path d="M4 4V0H0V4H4ZM4 4V8H20V4V0H4V4ZM4 20H8V4H4H0V20H4Z" fill="#9AB1D9" mask="url(#path-2-inside-1_309_549)"/>
+<defs>
+<filter id="filter0_f_309_549" x="0" y="0" width="20" height="20" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_309_549"/>
+</filter>
+</defs>
+</svg>

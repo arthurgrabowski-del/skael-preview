@@ -1,0 +1,57 @@
+    <!-- ===== AC-13 Multi-step booking form ===== -->
+    <section class="ac-section is-dark" id="termin">
+      <div class="ac-container is-narrow">
+        <div class="ac-head is-center" data-reveal>
+          <span class="ac-eyebrow">Skalierungscall</span>
+          <h2 class="ac-h2">Buche deinen kostenlosen <span class="ac-italic">Strategie-Call.</span></h2>
+          <p class="ac-lead">In 3 kurzen Schritten zu deinem unverbindlichen Audit-Gespräch.</p>
+        </div>
+        <div class="ac-form">
+          <form class="ac-form__shell" data-multistep novalidate>
+            <div class="ac-form__progress">
+              <div class="ac-form__dot is-active"></div>
+              <div class="ac-form__dot"></div>
+              <div class="ac-form__dot"></div>
+            </div>
+
+            <div class="ac-form__step is-active">
+              <div class="ac-form__steplabel">Schritt 1 von 3</div>
+              <div class="ac-form__q">Wie hoch ist dein aktueller Monatsumsatz?</div>
+              <div class="ac-form__options">
+                <label class="ac-opt"><input type="radio" name="revenue" value="u10"><span class="ac-opt__txt">Unter 10.000 €</span></label>
+                <label class="ac-opt"><input type="radio" name="revenue" value="10-50"><span class="ac-opt__txt">10.000 – 50.000 €</span></label>
+                <label class="ac-opt"><input type="radio" name="revenue" value="50-150"><span class="ac-opt__txt">50.000 – 150.000 €</span></label>
+                <label class="ac-opt"><input type="radio" name="revenue" value="150plus"><span class="ac-opt__txt">Über 150.000 €</span></label>
+              </div>
+            </div>
+
+            <div class="ac-form__step">
+              <div class="ac-form__steplabel">Schritt 2 von 3</div>
+              <div class="ac-form__q">Was ist dein größter Engpass?</div>
+              <div class="ac-form__options">
+                <label class="ac-opt"><input type="radio" name="bottleneck" value="leads"><span class="ac-opt__txt">Zu wenig qualifizierte Leads</span></label>
+                <label class="ac-opt"><input type="radio" name="bottleneck" value="closing"><span class="ac-opt__txt">Termine schließen nicht ab</span></label>
+                <label class="ac-opt"><input type="radio" name="bottleneck" value="scaling"><span class="ac-opt__txt">System lässt sich nicht skalieren</span></label>
+                <label class="ac-opt"><input type="radio" name="bottleneck" value="tracking"><span class="ac-opt__txt">Keine Transparenz über ROI</span></label>
+              </div>
+            </div>
+
+            <div class="ac-form__step">
+              <div class="ac-form__steplabel">Schritt 3 von 3</div>
+              <div class="ac-form__q">Wohin dürfen wir deine Analyse senden?</div>
+              <div class="ac-form__grid2">
+                <div class="ac-field"><label for="ac-name">Name</label><input id="ac-name" type="text" name="name" placeholder="Max Mustermann"></div>
+                <div class="ac-field"><label for="ac-company">Unternehmen</label><input id="ac-company" type="text" name="company" placeholder="Skael GmbH"></div>
+              </div>
+              <div class="ac-field"><label for="ac-email">E-Mail</label><input id="ac-email" type="email" name="email" placeholder="max@unternehmen.de"></div>
+            </div>
+
+            <div class="ac-form__nav">
+              <button type="button" class="ac-btn is-ghost" data-ms-prev>Zurück</button>
+              <button type="button" class="ac-btn" data-ms-next>Weiter</button>
+              <button type="submit" class="ac-btn" data-ms-submit>Call buchen</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>

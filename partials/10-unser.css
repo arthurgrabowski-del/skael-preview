@@ -1,0 +1,93 @@
+/* ===== Section 10 — Unser / Erwartungen ===== */
+.container-1400 {
+  z-index: 2;
+  width: calc(100% - 2.25rem);
+  max-width: 87.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+.unser-bg {
+  background-color: var(--black);
+  background-image: url('../images/unser-skael.svg'), url('../images/unser-bg.jpg');
+  background-position: 50% 100%, 50% 100%;
+  background-repeat: no-repeat, no-repeat;
+  background-size: contain, cover;
+  border-radius: 2.75rem;
+  width: 100%;
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+  padding: 3.35rem 1.5rem 0;
+  overflow: hidden;
+}
+.div-block-22 {
+  color: #aeb3b8;
+  text-align: center;
+  max-width: 41.125rem;
+  margin-bottom: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.bold-white-span { color: var(--white); font-weight: 500; }
+
+/* Dashboard-Bild + Notification-Stack */
+.div-block-24 {
+  max-width: 23.875rem;
+  height: 25rem;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+.image-7 { width: 100%; }
+
+.notification-wrapper {
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+  height: 6rem;
+  display: flex;
+  position: absolute;
+  inset: auto 0% 1rem;
+  pointer-events: none;
+}
+.notification-card {
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  object-fit: contain;
+  background-color: #ffffff1a;
+  border-radius: .75rem;
+  width: 21.25rem;
+  height: 3.625rem;
+  min-height: 3rem;
+  overflow: hidden;
+  /* Stack-Reveal Basis */
+  position: absolute;
+  opacity: 0;
+  transform: translateY(30px);
+  filter: blur(2px);
+  transition:
+    opacity .45s cubic-bezier(.22,.61,.36,1),
+    transform .45s cubic-bezier(.22,.61,.36,1),
+    filter .45s cubic-bezier(.22,.61,.36,1);
+}
+.notification-card.is-visible { opacity: 1; transform: translateY(0); filter: blur(0); z-index: 10; }
+.notification-card.is-stacked { opacity: 1; filter: blur(0); }
+.notification-card-img {
+  object-fit: cover;
+  width: 21.25rem;
+  height: auto;
+  min-height: 100%;
+  max-height: 100%;
+}
+
+/* Hintergrund-Gradient */
+.gradient-bg-unser { z-index: 1; position: absolute; inset: 0%; background-image: var(--grad-bg-unser); }
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 479px) {
+  .unser-bg { border-radius: 1.5rem; margin-top: 3.375rem; margin-bottom: 3.375rem; }
+  .div-block-24 { max-width: 15.5rem; height: 16rem; }
+  .notification-wrapper { height: 4rem; }
+  .notification-card { border-radius: .35rem; width: 12.8rem; height: auto; min-height: 2.3rem; }
+  .notification-card-img { width: 100%; height: 100%; }
+}

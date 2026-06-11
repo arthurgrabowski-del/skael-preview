@@ -1,0 +1,148 @@
+/* ============================================================
+   base.css — Typografie-Scale, Buttons, Container, Layout-Utilities
+   Werte 1:1 aus DESIGN-TOKENS.md (Webflow-Export)
+   ============================================================ */
+
+/* ---------- Layout-Primitives ---------- */
+.page-wrapper { position:relative; overflow:clip; }
+.section { padding-left:var(--section-pad-x); padding-right:var(--section-pad-x); background-color:#fff; position:relative; overflow:hidden; }
+.section.no-padding { padding-left:0; padding-right:0; }
+.section.blue { background:var(--blue); }
+.section.blue-grey { background:#f2f6f9; }
+.section.light-grey { background:var(--grey-background); }
+.section.overflow-hidden { overflow:hidden; }
+
+.container-l   { width:100%; max-width:var(--container-l);   margin-inline:auto; }
+.container-1320{ width:100%; max-width:var(--container-1320);margin-inline:auto; }
+
+/* vertikale Paddings (px-Paare desktop/mobile) */
+.padding--160-130 { padding-top:10rem; padding-bottom:10rem; }
+.padding--134-90  { padding-top:8.375rem; padding-bottom:8.375rem; }
+
+/* Flex-Gap-Utilities (rem) */
+.gap-v-8  { display:flex; flex-direction:column; gap:.5rem; }
+.gap-v-16 { display:flex; flex-direction:column; gap:1rem; width:100%; position:relative; z-index:2; }
+.gap-v-24 { display:flex; flex-direction:column; gap:1.5rem; }
+.gap-v-56 { display:flex; flex-direction:column; gap:3.5rem; }
+.gap-v-8-center, .gap-v-16-center, .gap-v-24-center { align-items:center; text-align:center; }
+
+/* ---------- Typografie-Scale (rem × fluide Root) ---------- */
+.title-large        { font-size:4.5rem;  line-height:90%;  font-weight:500; letter-spacing:-4px; }
+.title-large-black  { font-size:4.5rem;  line-height:90%;  font-weight:500; letter-spacing:-2px; color:var(--black); }
+.text-size-60-h2    { font-size:3.75rem; line-height:103%; font-weight:500; letter-spacing:-1.2px; }
+.text-size-58       { font-size:3.625rem;line-height:120%; font-weight:500; letter-spacing:-2px; }
+.text-size-56-h2    { font-size:3.5rem;  line-height:100%; font-weight:500; letter-spacing:-1.2px; }
+.text-size-huge     { font-size:2.875rem;line-height:120%; font-weight:500; letter-spacing:-1px; }
+.text-size-38-h3    { font-size:2.375rem;line-height:105%; font-weight:500; }
+.text-size-m-28     { font-size:1.75rem; line-height:110%; font-weight:600; letter-spacing:-.88px; }
+.hero_text-mono-gradient { font-size:1.75rem; line-height:100%; letter-spacing:-3px; font-family:var(--font-mono); }
+.text-size-24, .text-size-24-m-16 { font-size:1.5rem; line-height:100%; font-weight:500; letter-spacing:-.6px; }
+.text-size-bold-24  { font-size:1.5rem;  line-height:100%; font-weight:600; letter-spacing:-.6px; }
+.text-size-m-26     { font-size:1.5rem;  line-height:140%; font-weight:500; }
+.text-size-20       { font-size:1.25rem; line-height:110%; font-weight:500; letter-spacing:-.5px; }
+.text-size-sb-20, .text-size-med-20 { font-size:1.25rem; line-height:110%; font-weight:600; letter-spacing:-.5px; }
+.text-size-20-helvetica      { font-size:1.25rem; line-height:140%; font-weight:500; letter-spacing:.022em; font-family:var(--helvetica); }
+.text-size-20-helvetica-bold { font-size:1.25rem; line-height:140%; font-weight:700; letter-spacing:.022em; font-family:var(--helvetica); }
+.button-text-v2     { font-size:1.125rem;line-height:100%; font-weight:500; letter-spacing:.02em; font-family:var(--font-button); }
+.text-size-reg-18   { font-size:1.125rem;line-height:140%; font-weight:400; }
+.text-size-16-helvetica { font-size:1rem; line-height:140%; font-weight:500; letter-spacing:.022em; font-family:var(--helvetica); }
+.hero_text-mono-16  { font-size:1rem;    line-height:150%; font-weight:500; letter-spacing:normal; font-family:var(--fontjetbrains-mono); }
+.text-size-med-16   { font-size:1rem;    line-height:140%; font-weight:500; }
+.text-size-sb-16    { font-size:1rem;    line-height:140%; font-weight:600; }
+.text-size-reg-16   { font-size:1rem;    line-height:175%; font-weight:400; }
+.sec_text-mono-14   { font-size:.875rem; line-height:150%; letter-spacing:normal; font-family:var(--fontjetbrains-mono); color:var(--blue-gray); text-transform:uppercase; margin-bottom:0; }
+.sec_text-mono-14.is-white { color:var(--white); }
+.text-size-14       { font-size:.875rem; line-height:140%; font-weight:500; letter-spacing:normal; }
+.text-size-14-helvetica { font-size:.875rem; line-height:140%; font-weight:500; letter-spacing:.022em; font-family:var(--helvetica); }
+.text-size-14-reg-70{ font-size:.875rem; line-height:140%; font-weight:400; letter-spacing:-.02em; }
+.answer-text        { font-size:.875rem; line-height:1.4;  font-weight:400; letter-spacing:-.01rem; }
+.text-size-13       { font-size:.8125rem;line-height:150%; font-weight:500; }
+.text-size-12       { font-size:.8125rem;line-height:150%; font-weight:400; }
+.text-size-12-medium{ font-size:.8125rem;line-height:150%; font-weight:500; }
+.text-size-11-helvetica { font-size:.6875rem; line-height:140%; font-weight:500; letter-spacing:.022em; font-family:var(--helvetica); }
+
+.text-size-56-h2.is-white, .text-size-38-h3.is-white { color:var(--white); }
+.text-size-14.is-white-60 { color:#fff9; }
+.text-grey { color:var(--grey-text); }
+.is-grey { color:var(--grey-text); }
+.text-white { color:var(--white); }
+.text-blue { color:var(--blue); }
+.uppercase { text-transform:uppercase; }
+.italic-span { font-family:var(--ivy); font-style:italic; font-weight:400; }
+
+/* ---------- Primary-Button ---------- */
+.n-bnt-wrapper {
+  display:inline-flex; align-items:center; justify-content:center;
+  border-radius:100vw; padding:1px;
+  background:var(--grad-button);
+  box-shadow:var(--shadow-glass);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+.n-bnt-wrapper:hover { transform:translateY(-2px); box-shadow:var(--shadow-glass), 0 6px 20px #7990b64d; }
+.inner-n-btn {
+  display:inline-flex; align-items:center; gap:.5rem;
+  padding:1rem 1.75rem; border-radius:100vw;
+  background:var(--grad-button); color:var(--white);
+}
+.inner-n-btn .button-text-v2 { color:var(--white); }
+
+/* ---------- Eyebrow-Pattern ---------- */
+.eyebrow { display:inline-flex; align-items:center; gap:.5rem; }
+.eyebrow img { height:1rem; width:auto; }
+
+/* ---------- Helpers ---------- */
+.flex { display:flex; }
+.flex-col { display:flex; flex-direction:column; }
+.items-center { align-items:center; }
+.justify-center { justify-content:center; }
+.justify-between { justify-content:space-between; }
+.text-center { text-align:center; }
+.relative { position:relative; }
+.w-full { width:100%; }
+[hidden] { display:none !important; }
+
+/* ============================================================
+   Responsive Typografie-Scale (1:1 aus Webflow-Export)
+   base.css hatte zuvor keine Breakpoints → Mobile-Schrift zu groß.
+   ============================================================ */
+@media screen and (max-width:991px) {
+  .section { padding-left:2rem; padding-right:2rem; }
+  .text-size-60-h2 { font-size:2rem; }
+  .text-size-58    { font-size:2.5rem; }
+  .text-size-56-h2 { font-size:2rem; }
+  .text-size-huge  { font-size:2.5rem; }
+  .text-size-38-h3 { font-size:2rem; }
+  .text-size-13    { font-size:.875rem; }
+  .text-size-12, .text-size-12-medium { font-size:.875rem; }
+}
+@media screen and (max-width:767px) {
+  .section { padding-left:1.5rem; padding-right:1.5rem; }
+  .title-large, .title-large-black { font-size:3rem; }
+  .text-size-58    { font-size:2.25rem; }
+  .text-size-huge  { font-size:2.25rem; }
+  .text-size-38-h3 { font-size:1.5rem; }
+  .text-size-24, .text-size-24-m-16 { font-size:1.25rem; }
+  .hero_text-mono-gradient { font-size:1.25rem; }
+  .sec_text-mono-14 { font-size:.875rem; }
+  .text-size-20-helvetica { font-size:.875rem; }
+  .answer-text { font-size:.875rem; }
+}
+@media screen and (max-width:479px) {
+  .section { padding-left:1.25rem; padding-right:1.25rem; }
+  .title-large, .title-large-black { font-size:2rem; letter-spacing:-2px; }
+  .text-size-60-h2 { font-size:1.75rem; }
+  .text-size-58    { font-size:1.75rem; letter-spacing:-1.2px; }
+  .text-size-56-h2 { font-size:1.75rem; line-height:120%; }
+  .text-size-huge  { font-size:1.75rem; letter-spacing:-1.2px; }
+  .text-size-38-h3 { font-size:1.25rem; }
+  .text-size-m-28  { font-size:1.625rem; }
+  .text-size-m-26  { font-size:1.625rem; line-height:115%; }
+  .text-size-24-m-16 { font-size:1rem; }
+  .text-size-reg-18 { font-size:1rem; }
+  .text-size-sb-16 { font-size:1rem; }
+  .text-size-16-helvetica { font-size:.8rem; }
+  .text-size-20-helvetica-bold { font-size:1rem; }
+  .hero_text-mono-gradient { font-size:1.375rem; }
+  .sec_text-mono-14 { font-size:.625rem; }
+  .button-text-v2 { font-size:.875rem; }
+}

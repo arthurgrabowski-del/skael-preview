@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skael API — Alle B2B-Kontakte. Alle Pitches. Ein System.</title>
+  <meta name="description" content="Skael findet verifizierte E-Mails, Telefonnummern und liefert personalisierte Pitch-Videos für jeden Lead. Eine Plattform. Per Credit. Per API. DSGVO-konform.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css?v=2">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/ac-sections.css?v=24">
+</head>
+<body class="body_white">
+
+  <!-- ============ Navbar ============ -->
+  <div class="navbar-wrapper">
+    <header class="navbar-v2" role="banner">
+      <div class="nav-containerv2">
+        <a href="index.html" class="header-logo-link-v2" aria-label="SKAEL Startseite">
+          <img src="images/skael-full-b.svg" alt="SKAEL" class="logo-img">
+        </a>
+        <nav class="nav-menu" role="navigation" aria-label="Hauptnavigation">
+          <ul class="header-nav-list">
+            <li class="nav-li"><a href="#plattform" class="header-link-v2">Plattform</a></li>
+            <li class="nav-li"><a href="#endpunkte" class="header-link-v2">Endpunkte</a></li>
+            <li class="nav-li"><a href="#credits" class="header-link-v2">Credits</a></li>
+            <li class="nav-li"><a href="#faq" class="header-link-v2">FAQ</a></li>
+          </ul>
+          <div class="nav-buttons-div-v2">
+            <a href="https://api.skael.de/" target="_blank" rel="noopener" class="nav-cta-btn">
+              <div>Kostenlos starten</div>
+              <img src="images/skael-h-cta.svg" alt="" class="icon-24">
+            </a>
+          </div>
+        </nav>
+        <button class="menu-button" aria-label="Menü öffnen" aria-expanded="false">
+          <span class="burger-line"></span><span class="burger-line"></span>
+        </button>
+      </div>
+    </header>
+    <div class="header-marquee-wrapper" aria-hidden="true">
+      <div class="marquee-content-h">
+        <img src="images/skael-wh.svg" alt="" class="image-9"><div>Verifizierte E-Mails &amp; Telefonnummern</div>
+        <img src="images/skael-wh.svg" alt="" class="image-9"><div>Personalisierte Pitch-Videos</div>
+        <img src="images/skael-wh.svg" alt="" class="image-9"><div>35+ API-Endpunkte</div>
+        <img src="images/skael-wh.svg" alt="" class="image-9"><div>DSGVO-konform · Server in der EU</div>
+      </div>
+      <div class="marquee-content-h">
+        <img src="images/skael-wh.svg" alt="" class="image-9"><div>Verifizierte E-Mails &amp; Telefonnummern</div>
+        <img src="images/skael-wh.svg" alt="" class="image-9"><div>Personalisierte Pitch-Videos</div>
+        <img src="images/skael-wh.svg" alt="" class="image-9"><div>35+ API-Endpunkte</div>
+        <img src="images/skael-wh.svg" alt="" class="image-9"><div>DSGVO-konform · Server in der EU</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrapper">
+
+    <!-- ===== API-01 Hero (Vollflächiger Verlauf + Grid, 2-spaltig mit Live-Konsole) ===== -->
+    <section class="api-hero" id="hero">
+      <div class="api-hero__bg" aria-hidden="true"></div>
+      <div class="ac-container api-hero__inner">
+        <div class="api-hero__copy">
+          <p class="sec_text-mono-14" data-hero-load>B2B-Dateninfrastruktur · Per Credit · Per API</p>
+          <h1 class="api-hero__h1" data-blur-text>Alle B2B-Kontakte. Alle Pitches. <span class="italic-span">Ein System.</span></h1>
+          <p class="api-hero__sub" data-hero-load>Skael findet die Entscheider in deinem Markt – verifizierte E-Mails, Telefonnummern und ein personalisiertes Pitch-Video für jeden Lead. Auf einer Plattform.</p>
+          <div class="api-hero__cta" data-hero-load>
+            <a href="https://api.skael.de/" target="_blank" rel="noopener" class="ac-btn">Kostenlos starten
+              <svg class="ac-btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="api-hero__note">Keine Subscription. Credits laufen nicht ab.</span>
+          </div>
+          <div class="api-hero__badges" data-hero-load>
+            <span>DSGVO-konform</span><span>Server in der EU</span><span>140+ Teams</span>
+          </div>
+        </div>
+        <div class="api-hero__demo" data-hero-load>
+          <div class="api-console">
+            <div class="api-console__bar"><i></i><i></i><i></i><span>skael · enrichment</span></div>
+            <div class="api-console__body">
+              <p class="api-console__line"><span class="tk-c">$</span> skael find-email <span class="tk-s">"Max Mustermann"</span> --company <span class="tk-s">musterfirma.de</span></p>
+              <p class="api-console__line is-dim">… Quellen geprüft · Person verifiziert</p>
+              <p class="api-console__line"><span class="tk-k">email</span>     <span class="tk-s">m.mustermann@musterfirma.de</span> <span class="api-chip is-ok">✓ verifiziert</span></p>
+              <p class="api-console__line"><span class="tk-k">phone</span>     <span class="tk-s">+49 151 ··· ·· 42</span> <span class="api-chip is-ok">✓ Durchwahl</span></p>
+              <p class="api-console__line"><span class="tk-k">video</span>     <span class="tk-s">skael.video/max-musterfirma</span> <span class="api-chip is-play">▶ gerendert</span></p>
+              <p class="api-console__line is-dim">15 Credits abgebucht – nur bei Erfolg<span class="api-console__cursor"></span></p>
+            </div>
+          </div>
+          <div class="api-float api-float--1">✓ E-Mail verifiziert</div>
+          <div class="api-float api-float--2">▶ Pitch-Video bereit</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== API-02 Live-Stream-Band ===== -->
+    <section class="api-stream" aria-hidden="true">
+      <div class="api-stream__track">
+        <div class="api-stream__row">
+          <span>POST /enrichments/find_email_person <b>→ 200</b> · 15 cr</span>
+          <span>POST /enrichments/verify_email <b>→ 200</b> · valid</span>
+          <span>POST /enrichments/get_company_ubo <b>→ 200</b> · 2 owners</span>
+          <span>POST /video-campaigns/…/prospects <b>→ 201</b> · render queued</span>
+          <span>POST /enrichments/stepstone_jobs <b>→ 200</b> · 38 results</span>
+          <span>POST /enrichments/find_phone_linkedin <b>→ 200</b> · 450 cr</span>
+        </div>
+        <div class="api-stream__row" aria-hidden="true">
+          <span>POST /enrichments/find_email_person <b>→ 200</b> · 15 cr</span>
+          <span>POST /enrichments/verify_email <b>→ 200</b> · valid</span>
+          <span>POST /enrichments/get_company_ubo <b>→ 200</b> · 2 owners</span>
+          <span>POST /video-campaigns/…/prospects <b>→ 201</b> · render queued</span>
+          <span>POST /enrichments/stepstone_jobs <b>→ 200</b> · 38 results</span>
+          <span>POST /enrichments/find_phone_linkedin <b>→ 200</b> · 450 cr</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== API-03 Zahlen-Band (Count-up) ===== -->
+    <section class="api-stats">
+      <div class="ac-container">
+        <div class="api-stats__grid">
+          <div class="api-stats__item" data-reveal><b><span data-count="140">0</span>+</b><span>Teams arbeiten mit Skael</span></div>
+          <div class="api-stats__item" data-reveal><b><span data-count="35">0</span>+</b><span>Endpunkte in einer API</span></div>
+          <div class="api-stats__item" data-reveal><b><span data-count="10">0</span>+</b><span>native CRM- &amp; Outreach-Integrationen</span></div>
+          <div class="api-stats__item" data-reveal><b><span data-count="1">0</span></b><span>API-Key für alles</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== API-04 Bento: Die Plattform ===== -->
+    <section class="ac-section" id="plattform">
+      <div class="ac-container">
+        <div class="ac-head" data-reveal>
+          <span class="ac-eyebrow">Die Plattform</span>
+          <h2 class="ac-h2">Vier Tools weniger. <span class="ac-italic">Ein System mehr.</span></h2>
+        </div>
+        <div class="api-bento">
+          <div class="api-bento__tile is-video" data-reveal>
+            <span class="api-bento__tag">SkaelReach</span>
+            <div class="api-bento__videomock">
+              <span class="api-bento__hi">Hi <em>{{Vorname}}</em> 👋</span>
+              <span class="api-bento__playdot"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            </div>
+            <h3>Personalisierte Pitch-Videos für jeden Lead</h3>
+            <p>Eine Aufnahme – Skael personalisiert Name, Firma und Anlass live auf der Textfläche. Jeder Lead bekommt eine eigene Video-Landingpage mit CTA.</p>
+          </div>
+          <div class="api-bento__tile" data-reveal>
+            <span class="api-bento__tag">Finden</span>
+            <h3>Entscheider-Daten in Sekunden</h3>
+            <p>E-Mails und Telefonnummern über Name, Firma oder LinkedIn-Profil.</p>
+            <code class="api-bento__code">find_email → m.mustermann@…  ✓</code>
+          </div>
+          <div class="api-bento__tile" data-reveal>
+            <span class="api-bento__tag">Verifizieren</span>
+            <h3>Keine Bounces, keine info@</h3>
+            <p>Jede Adresse auf Personenebene geprüft, bevor sie dein System verlässt.</p>
+            <code class="api-bento__code">verify_email → deliverable ✓</code>
+          </div>
+          <div class="api-bento__tile" data-reveal>
+            <span class="api-bento__tag">Anreichern</span>
+            <h3>Dein CRM bleibt aktuell</h3>
+            <p>Skael ergänzt neue Infos und erkennt veraltete Datensätze – direkt in deinem CRM.</p>
+            <code class="api-bento__code">enrich → 12 Felder aktualisiert ✓</code>
+          </div>
+          <div class="api-bento__tile" data-reveal>
+            <span class="api-bento__tag">Deutsche Register</span>
+            <h3>Handelsregister bis UBO</h3>
+            <p>Bundesanzeiger-Finanzen, Gesellschafterlisten, wirtschaftlich Berechtigte – direkt aus der Quelle, per Request.</p>
+          </div>
+          <div class="api-bento__tile" data-reveal>
+            <span class="api-bento__tag">Jobs &amp; Signale</span>
+            <h3>Kauf-Signale aus Stellenanzeigen</h3>
+            <p>LinkedIn, Indeed, Stepstone, Kununu, Arbeitsagentur – wer einstellt, hat Budget.</p>
+            <code class="api-bento__code">stepstone_jobs → 38 Treffer</code>
+          </div>
+          <div class="api-bento__tile" data-reveal>
+            <span class="api-bento__tag">Integrationen</span>
+            <h3>Verbindet sich mit deinem Stack</h3>
+            <div class="api-bento__logos">
+              <span>HubSpot</span><span>Pipedrive</span><span>Salesforce</span><span>Close</span><span>Apollo</span><span>Notion</span><span>Airtable</span><span>Smartlead</span><span>Instantly</span>
+            </div>
+          </div>
+          <div class="api-bento__tile is-dark" data-reveal>
+            <span class="api-bento__tag">Compliance</span>
+            <h3>DSGVO-konform</h3>
+            <p>Datenerhebung nach geltenden Datenschutzrichtlinien – Server in der EU.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== API-05 Endpoint-Explorer (interaktiv) ===== -->
+    <section class="ac-section is-dark is-systemdark" id="endpunkte">
+      <div class="ac-container">
+        <div class="ac-head" data-reveal>
+          <span class="ac-eyebrow">API-Katalog</span>
+          <h2 class="ac-h2">35+ Endpunkte. <span class="ac-italic">Ein API-Key.</span></h2>
+        </div>
+        <div class="api-ex" data-api-ex data-reveal>
+          <div class="api-ex__tabs" role="tablist">
+            <button type="button" class="api-ex__tab is-active" data-ex-tab="kontakte" role="tab">Kontaktdaten</button>
+            <button type="button" class="api-ex__tab" data-ex-tab="register" role="tab">Firmendaten DE</button>
+            <button type="button" class="api-ex__tab" data-ex-tab="jobs" role="tab">Jobs &amp; Signale</button>
+            <button type="button" class="api-ex__tab" data-ex-tab="research" role="tab">Web &amp; Research</button>
+          </div>
+          <div class="api-ex__panes">
+            <div class="api-ex__pane is-active" data-ex-pane="kontakte">
+              <div class="api-ex__list">
+                <div class="api-ex__row"><b>Find Email</b><span>per Name + Firma oder LinkedIn-URL</span><code>POST /enrichments/find_email_person</code></div>
+                <div class="api-ex__row"><b>Find Phone</b><span>Durchwahl auf Personenebene</span><code>POST /enrichments/find_phone_person</code></div>
+                <div class="api-ex__row"><b>Verify Email</b><span>Zustellbarkeit &amp; Validität</span><code>POST /enrichments/verify_email</code></div>
+              </div>
+              <pre class="api-ex__code"><code>{
+  <span class="tk-k">"email"</span>:  <span class="tk-s">"m.mustermann@musterfirma.de"</span>,
+  <span class="tk-k">"status"</span>: <span class="tk-s">"verified"</span>,
+  <span class="tk-k">"credits_used"</span>: <span class="tk-n">15</span>
+}</code></pre>
+            </div>
+            <div class="api-ex__pane" data-ex-pane="register">
+              <div class="api-ex__list">
+                <div class="api-ex__row"><b>Handelsregister</b><span>Get / Search / Autocomplete Company</span><code>POST /enrichments/get_company</code></div>
+                <div class="api-ex__row"><b>Bundesanzeiger</b><span>mehrjährige Finanzdaten je Firma</span><code>POST /enrichments/get_company_financials</code></div>
+                <div class="api-ex__row"><b>Owners &amp; UBO</b><span>Gesellschafter &amp; wirtschaftlich Berechtigte</span><code>POST /enrichments/get_company_ubo</code></div>
+                <div class="api-ex__row"><b>Imprint &amp; Tax IDs</b><span>Impressum &amp; USt-ID strukturiert</span><code>POST /enrichments/extract_tax_identifiers</code></div>
+              </div>
+              <pre class="api-ex__code"><code>{
+  <span class="tk-k">"company"</span>: <span class="tk-s">"Musterfirma GmbH"</span>,
+  <span class="tk-k">"hrb"</span>:     <span class="tk-s">"HRB 12345 B"</span>,
+  <span class="tk-k">"ubo"</span>:     [<span class="tk-s">"Max Mustermann (62%)"</span>]
+}</code></pre>
+            </div>
+            <div class="api-ex__pane" data-ex-pane="jobs">
+              <div class="api-ex__list">
+                <div class="api-ex__row"><b>LinkedIn · Indeed</b><span>Stellenanzeigen als Kauf-Signal</span><code>POST /enrichments/linkedin_jobs_search</code></div>
+                <div class="api-ex__row"><b>Stepstone · Kununu</b><span>DACH-Portale mit Branchen-Filtern</span><code>POST /enrichments/stepstone_jobs</code></div>
+                <div class="api-ex__row"><b>Arbeitsagentur</b><span>Bundesagentur-Listings mit DE-Filtern</span><code>POST /enrichments/arbeitsagentur_jobs</code></div>
+                <div class="api-ex__row"><b>Registry Monitors</b><span>Registeränderungen als Webhook</span><code>HOOK signierte Events</code></div>
+              </div>
+              <pre class="api-ex__code"><code>{
+  <span class="tk-k">"jobs"</span>: <span class="tk-n">38</span>,
+  <span class="tk-k">"signal"</span>: <span class="tk-s">"hiring: Vertrieb (3 offene Stellen)"</span>
+}</code></pre>
+            </div>
+            <div class="api-ex__pane" data-ex-pane="research">
+              <div class="api-ex__list">
+                <div class="api-ex__row"><b>Web Scraper</b><span>Inhalte &amp; Metadaten je URL</span><code>POST /enrichments/web_scraper</code></div>
+                <div class="api-ex__row"><b>AI Research Agent</b><span>mehrstufige Recherche mit Tools</span><code>POST /enrichments/ai_research_agent</code></div>
+                <div class="api-ex__row"><b>ICP Checker</b><span>Websites per KI gegen dein Wunschprofil</span><code>POST /enrichments/icp_checker</code></div>
+                <div class="api-ex__row"><b>Maps Search</b><span>Unternehmen geografisch finden</span><code>POST /enrichments/maps_search</code></div>
+              </div>
+              <pre class="api-ex__code"><code>{
+  <span class="tk-k">"icp_match"</span>: <span class="tk-n">0.92</span>,
+  <span class="tk-k">"reason"</span>: <span class="tk-s">"B2B · 11-50 MA · DACH"</span>
+}</code></pre>
+            </div>
+          </div>
+        </div>
+        <p class="ac-ep__note" data-reveal>Alle Endpunkte mit Auth, Rate Limits und Error-Envelope dokumentiert. <a href="https://api.skael.de/" target="_blank" rel="noopener">Zu den Docs auf api.skael.de →</a></p>
+      </div>
+    </section>
+
+    <!-- ===== API-06 Credit-Beleg ===== -->
+    <section class="ac-section is-grey" id="credits">
+      <div class="ac-container">
+        <div class="api-rc__cols">
+          <div class="api-rc__body" data-reveal>
+            <span class="ac-eyebrow">Credits</span>
+            <h2 class="ac-h2">Pay-as-you-use. <span class="ac-italic">Wie ein Kassenbon.</span></h2>
+            <p class="ac-lead">Keine Subscription, keine Sitze, kein Verfall. Du kaufst Credits und gibst sie nur aus, wenn Skael liefert – fehlgeschlagene Lookups kosten nichts oder fast nichts.</p>
+            <ul class="api-rc__points">
+              <li>Credits werden nur bei Erfolg verbraucht</li>
+              <li>Nicht-zustellbare E-Mails kosten keine vollen Credits</li>
+              <li>Credits laufen nicht ab</li>
+            </ul>
+            <a href="https://api.skael.de/pricing" target="_blank" rel="noopener" class="ac-btn">Alle Preise ansehen
+              <svg class="ac-btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="api-rc__receipt" data-reveal>
+            <div class="api-rc__rhead">SKAEL · CREDIT-BELEG<span>Beispiel: 100 Ziel-Firmen</span></div>
+            <div class="api-rc__rline"><span>100 × Website gescannt</span><i></i><b>100 cr</b></div>
+            <div class="api-rc__rline"><span>80 × E-Mail verifiziert <em>à 15</em></span><i></i><b>1.200 cr</b></div>
+            <div class="api-rc__rline"><span>20 × Telefonnummer <em>à 450</em></span><i></i><b>9.000 cr</b></div>
+            <div class="api-rc__rline"><span>20 × Pitch-Video <em>pro Render</em></span><i></i><b>siehe /pricing</b></div>
+            <div class="api-rc__rsum"><span>Abgebucht</span><b>10.300 Credits</b></div>
+            <div class="api-rc__rfoot">Nur bei Erfolg · Kein Verfall · DSGVO-konform</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== API-07 SkaelReach 1→∞ ===== -->
+    <section class="ac-section">
+      <div class="ac-container">
+        <div class="ac-head is-center" data-reveal>
+          <span class="ac-eyebrow">SkaelReach</span>
+          <h2 class="ac-h2">Eine Aufnahme. <span class="ac-italic">Tausend persönliche Pitches.</span></h2>
+          <p class="ac-lead" style="margin-inline:auto;">Cold-Mail-Templates wirken austauschbar, manuelle Loom-Videos skalieren nicht. SkaelReach personalisiert dein Video für jeden Kontakt – auf einer eigenen Landingpage mit CTA.</p>
+        </div>
+        <div class="api-sr" data-reveal>
+          <div class="api-sr__source">
+            <span class="api-sr__rec">● REC</span>
+            <span class="api-sr__srctitle">Deine eine Aufnahme</span>
+            <span class="api-sr__srcsub">Stimme &amp; Video bleiben statisch</span>
+          </div>
+          <div class="api-sr__arrow" aria-hidden="true">→</div>
+          <div class="api-sr__fan">
+            <div class="api-sr__card"><span class="api-sr__hi">Hi <b>Anna</b> 👋</span><span class="api-sr__co">für Nordwind GmbH</span><span class="api-sr__cta">Termin buchen →</span></div>
+            <div class="api-sr__card is-mid"><span class="api-sr__hi">Hi <b>Markus</b> 👋</span><span class="api-sr__co">für Baltic Software</span><span class="api-sr__cta">Termin buchen →</span></div>
+            <div class="api-sr__card"><span class="api-sr__hi">Hi <b>Lea</b> 👋</span><span class="api-sr__co">für Hansa Logistik</span><span class="api-sr__cta">Termin buchen →</span></div>
+          </div>
+        </div>
+        <div class="api-sr__notes" data-reveal>
+          <span>✕ Loom manuell für jeden Lead</span>
+          <span>✕ Video im E-Mail-Anhang versteckt</span>
+          <span>✓ Textfläche live personalisiert</span>
+          <span>✓ Abgerechnet pro Render, nicht pro Sitz</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== API-08 FAQ ===== -->
+    <section class="ac-section is-grey" id="faq">
+      <div class="ac-container is-narrow">
+        <div class="ac-head is-center" data-reveal>
+          <span class="ac-eyebrow">FAQ</span>
+          <h2 class="ac-h2">Häufig gestellte <span class="ac-italic">Fragen.</span></h2>
+        </div>
+        <div class="ac-faq" data-reveal>
+          <div class="ac-faq__item is-open" data-accordion-item>
+            <button type="button" class="ac-faq__q" data-accordion-trigger aria-expanded="true">Wie funktioniert das Credit-System?<span class="ac-faq__icon">+</span></button>
+            <div class="ac-faq__a" data-accordion-content><p>Du zahlst pro tatsächlicher Datennutzung. Credits werden nur bei Erfolg verbraucht – also bei einer verifizierten E-Mail oder gefundenen Telefonnummer. Scrapes und nicht gefundene Daten kosten weniger oder nichts.</p></div>
+          </div>
+          <div class="ac-faq__item" data-accordion-item>
+            <button type="button" class="ac-faq__q" data-accordion-trigger aria-expanded="false">Ist die Datenerhebung DSGVO-konform?<span class="ac-faq__icon">+</span></button>
+            <div class="ac-faq__a" data-accordion-content><p>Ja. Die Datenerhebung erfolgt unter Berücksichtigung geltender Datenschutzrichtlinien – mit Servern in der EU.</p></div>
+          </div>
+          <div class="ac-faq__item" data-accordion-item>
+            <button type="button" class="ac-faq__q" data-accordion-trigger aria-expanded="false">Mit welchen Tools verbindet sich Skael?<span class="ac-faq__icon">+</span></button>
+            <div class="ac-faq__a" data-accordion-content><p>HubSpot, Pipedrive, Salesforce, Close, Monday, Apollo, Notion, Airtable, Smartlead, Instantly – und alle gängigen CRM-, Outreach- und Marketing-Tools.</p></div>
+          </div>
+          <div class="ac-faq__item" data-accordion-item>
+            <button type="button" class="ac-faq__q" data-accordion-trigger aria-expanded="false">Brauche ich noch ein separates Video-Tool wie Pitchlane oder Sendspark?<span class="ac-faq__icon">+</span></button>
+            <div class="ac-faq__a" data-accordion-content><p>Nein. SkaelReach deckt dieselbe Personalisierung ab – pro Credit statt pro Sitz, in derselben Plattform wie deine Kontaktdaten.</p></div>
+          </div>
+          <div class="ac-faq__item" data-accordion-item>
+            <button type="button" class="ac-faq__q" data-accordion-trigger aria-expanded="false">Wie hoch ist die Datenqualität?<span class="ac-faq__icon">+</span></button>
+            <div class="ac-faq__a" data-accordion-content><p>Verifiziert auf Personenebene. Nicht-zustellbare E-Mails kosten dich keine vollen Credits.</p></div>
+          </div>
+          <div class="ac-faq__item" data-accordion-item>
+            <button type="button" class="ac-faq__q" data-accordion-trigger aria-expanded="false">Brauche ich technisches Know-how für die API?<span class="ac-faq__icon">+</span></button>
+            <div class="ac-faq__a" data-accordion-content><p>Nein. Die API ist optional – du kannst alle Funktionen auch über die Skael-Oberfläche nutzen. Für Builders gibt es REST, Webhooks, Batch sowie Sync- und Async-Verarbeitung.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== API-09 Final CTA (Panel) ===== -->
+    <section class="ac-section">
+      <div class="ac-container">
+        <div class="api-final" data-reveal>
+          <div class="api-final__grid" aria-hidden="true"></div>
+          <h2 class="ac-h2">Bau deine B2B-Pipeline <span class="ac-italic">mit Skael.</span></h2>
+          <p>Reduziere Kosten. Erhöhe Datenqualität. Pitche auf Video. Alles auf einer API.</p>
+          <a href="https://api.skael.de/" target="_blank" rel="noopener" class="ac-btn">Kostenlos starten
+            <svg class="ac-btn-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <span class="api-final__note">Keine Subscription · Credits laufen nicht ab · DSGVO-konform · Server in der EU</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <section class="section light-grey">
+      <div class="n-footer-nav">
+        <div class="div-block-28">
+          <a href="index.html" class="f-link-logo"><img src="images/skael-full-b.svg" loading="lazy" alt="SKAEL" class="logo-img"></a>
+          <div class="div-block-29">
+            <div class="text-size-14-helvetica">B2B-Dateninfrastruktur</div>
+            <a href="https://api.skael.de/" target="_blank" rel="noopener" class="n-bnt-wrapper">
+              <span class="inner-n-btn">
+                <span class="btn-logo medium"></span>
+                <span class="button-text-v2 size-16">Kostenlos starten</span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="f-columns">
+          <div class="footer-column">
+            <p class="sec_text-mono-14">Skael</p>
+            <ul role="list" class="n-footer-nav-list">
+              <li class="footer-nav-item"><a href="index.html" class="n-footer-link">Agentur</a></li>
+              <li class="footer-nav-item"><a href="#plattform" class="n-footer-link">Plattform</a></li>
+              <li class="footer-nav-item"><a href="#endpunkte" class="n-footer-link">Endpunkte</a></li>
+              <li class="footer-nav-item"><a href="#credits" class="n-footer-link">Credits</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <p class="sec_text-mono-14">Kontakt</p>
+            <ul role="list" class="n-footer-nav-list">
+              <li class="footer-nav-item"><a href="mailto:office@skael.de" class="n-footer-link">office@skael.de</a></li>
+              <li class="footer-nav-item"><a href="https://api.skael.de/" target="_blank" rel="noopener" class="n-footer-link">api.skael.de</a></li>
+              <li class="footer-nav-item"><a href="https://partner.skael.de/impressum" class="n-footer-link">Impressum</a></li>
+              <li class="footer-nav-item"><a href="https://partner.skael.de/datenschutz" class="n-footer-link">Datenschutz</a></li>
+            </ul>
+          </div>
+          <div class="only-mob">
+            <div class="btm-footer-links">
+              <p class="text-size-14 mob-margin">© 2026 SKAEL</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="btm-sec"><img src="images/btm-skael.svg" loading="lazy" alt="" class="image-8">
+      <div class="btm-footer-gr">
+        <div class="btm-footer">
+          <div class="only-desktop">
+            <div class="btm-footer-links">
+              <p class="text-size-14 mob-margin">© 2026 SKAEL</p>
+              <a href="https://partner.skael.de/impressum" class="text-size-14 footer-l">Impressum</a>
+              <a href="https://partner.skael.de/datenschutz" class="text-size-14 footer-r">Datenschutz</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div><!-- /page-wrapper -->
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
+  <script src="js/main.js?v=24" defer></script>
+</body>
+</html>

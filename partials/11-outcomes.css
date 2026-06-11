@@ -1,0 +1,164 @@
+/* ============================================================
+   Section 11 — Outcomes
+   ============================================================ */
+
+.section.blue-grey {
+  pointer-events: auto;
+  background-color: #e8ecf0;
+  background-image: url('../images/tSECTION.png');
+  background-position: 0 0;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.padding--48-90 {
+  z-index: 2;
+  padding-top: 3rem;
+  padding-bottom: 5.625rem;
+  position: relative;
+}
+
+.container-full {
+  max-width: 100vw;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.outcome-fade {
+  padding-top: 4rem;
+  -webkit-mask-image: linear-gradient(to bottom, black 0%, black 60%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 0%, black 60%, transparent 100%);
+}
+
+/* Titel-Karte */
+.outcome-t-wrapper {
+  background-image: url('../images/grid.png');
+  background-position: 0 0;
+  background-size: cover;
+  border-top: 1px solid #b0c3e5;
+  border-left: 1px solid #b0c3e5;
+  border-right: 1px solid #b0c3e5;
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 4.5rem;
+  padding-left: 71px;
+  padding-right: 71px;
+  display: flex;
+  position: relative;
+  box-shadow: 0 -1px 1px #fff3;
+}
+.gradient-c-border-title {
+  background-color: #a6bbd91f;
+  background-image: linear-gradient(129deg, #ffffff80, #ffffff54);
+  border-top: 1px solid #a6bbd9;
+  border-left: 1px solid #a6bbd9;
+  border-right: 1px solid #a6bbd9;
+  border-top-left-radius: 1.125rem;
+  border-top-right-radius: 1.125rem;
+  padding: 2.5rem .75rem 3rem;
+  position: relative;
+  box-shadow: 0 -.5px 1px #fff3;
+}
+
+.sec-badge-wrapper {
+  background-color: #fff;
+  border-radius: 100px;
+  justify-content: center;
+  align-items: center;
+  padding: .5rem 1rem .25rem;
+  display: flex;
+}
+
+.outcome-icon {
+  background: var(--grad-outcome-icon);
+  box-shadow: 0 2px 29px 0 #a6bbd9;
+  border-radius: .5rem;
+  justify-content: center;
+  align-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: .5rem;
+  display: flex;
+}
+.section-scael { height: 1.5rem; }
+
+/* Grid + Cards */
+.outcome-grid {
+  grid-column-gap: 1.25rem;
+  grid-row-gap: 1.25rem;
+  grid-template-rows: auto auto;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-auto-columns: 1fr;
+  max-width: 66rem;
+  margin-bottom: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+}
+.outcome-element {
+  grid-column-gap: 1rem;
+  grid-row-gap: 1rem;
+  background-color: var(--white);
+  border-radius: .5rem;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 1rem;
+  display: flex;
+  box-shadow: var(--shadow-outcome);
+}
+.outcome-icon-48 {
+  background: linear-gradient(140.36deg, rgba(255,255,255,.4) 10.07%, rgba(166,187,217,.4) 133.77%);
+  border-radius: 1rem;
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Divider-Block */
+.div-block-37-copy {
+  grid-column-gap: 2rem;
+  grid-row-gap: 2rem;
+  flex-flow: column;
+  justify-content: flex-start;
+  align-items: center;
+  max-width: 45rem;
+  margin-top: 3.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  position: relative;
+}
+.line-25 { border-bottom: 1px solid #cfdce8; width: 100%; max-width: 25%; box-shadow: 0 .5px 2px #fff; }
+.line-50 { border-bottom: 1px solid #cfdce8; width: 100%; max-width: 50%; box-shadow: 0 .5px 2px #fff; }
+.div-block-36 { border-bottom: 1px solid #cfdce8; width: 100%; box-shadow: 0 .5px 2px #fff; }
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 991px) {
+  .padding--48-90 { padding-top: 7rem; padding-bottom: 7rem; }
+  .outcome-grid { grid-template-columns: 1fr 1fr; }
+}
+@media screen and (max-width: 767px) {
+  .padding--48-90 { padding-top: 5rem; padding-bottom: 5rem; }
+  .outcome-grid {
+    grid-column-gap: 1rem;
+    grid-row-gap: 1rem;
+    flex-flow: column;
+    display: flex;
+  }
+}
+@media screen and (max-width: 479px) {
+  .padding--48-90 { padding-top: 0; padding-bottom: 0; }
+  .outcome-fade {
+    padding-top: 3.375rem;
+    -webkit-mask-image: linear-gradient(to bottom, black 0%, black 70%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 0%, black 70%, transparent 100%);
+  }
+  .outcome-t-wrapper { padding-left: 1rem; padding-right: 1rem; }
+  .gradient-c-border-title { padding-bottom: 1.5rem; }
+  .outcome-grid { grid-column-gap: .625rem; grid-row-gap: .625rem; }
+  .div-block-37-copy { grid-column-gap: 1rem; grid-row-gap: 1rem; margin-top: 3.375rem; }
+}
